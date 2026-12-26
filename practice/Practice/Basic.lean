@@ -11,7 +11,7 @@ public section
 namespace ScanDemo
 
 -- 問題の数学的な定義
-def HasTrue (xs : List Bool) : Prop :=
+@[expose] def HasTrue (xs : List Bool) : Prop :=
   true ∈ xs
 
 -- 戻り値は「判定結果」と「調べた要素数」
